@@ -1,3 +1,3 @@
 Welcome to the obsidian-snippets wiki!
 
-[text](url)
+[timeline callout](https://github.com/rvanc/obsidian-snippets/wiki/Timeline-callout)
