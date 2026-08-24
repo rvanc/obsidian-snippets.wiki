@@ -73,38 +73,29 @@ Snippet:
 
 ## Double timeline
 
-This works by adding slots to the timeline events by adding the `sx` callout, where x is any number from 1 to 15 (could be expanded but I have no need for more at the moment).
-This is still a single timeline, so you also have to add a `right` or `left` callout to each event slot, so it ends up in the correct timeline. 
+This works by using the default timeline but adding a twin options. Twins will be on the same 'row' (height) on the timelines. If twins are both on the same side (eg left) it will not work, they need to alternate sides.
 
-<img width="754" height="846" alt="image" src="https://github.com/user-attachments/assets/649d0659-53b4-4dcd-bbd2-4bf0143ec44d" />
+<img width="785" height="573" alt="image" src="https://github.com/user-attachments/assets/2a131924-bb2b-4d58-b88a-7d697e3c4e7c" />
 
 The snippet:
 ```
-> [!timeline-columns]
+> [!timeline]
 > ### Timeline A
 > ### Timeline B
 >
-> > [!event-left-s1-crimson] 1147
-> > ### Attack!
-> > The border provinces are attacked
+> > [!event-left-crimson] 1147
+> > ### Event
+> > An event
 >
-> > [!event-left-s3-azure] 1149
-> > ### Holding out.
-> > Holding out for reinforcements.
+> > [!event-right-azure-twin] 1147 
+> > ### Another event
+> > Another event at the same time in another timeline
 >
-> > [!event-left-s5-crimson] 1150
-> > ### Victory!
-> > The enemy is defeated!
+> > [!event-left-crimson] 1148
+> > ### Event
+> > Single event left timeline
 >
-> > [!event-right-s1-azure] 1147
-> > ### Reports reach the capital
-> > People are horrified!
->
-> > [!event-right-s2-crimson] 1148
-> > ### The muster
-> > The Crown starts the muster and envoys are dispatched
->
-> > [!event-right-s4-azure] 1150
-> > ### Onwards!
-> > The relief army heads for the borders.
+> > [!event-right-azure] 1149
+> > ### Event
+> > Single event right timeline
 ```
